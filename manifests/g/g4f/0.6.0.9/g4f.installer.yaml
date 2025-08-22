@@ -1,0 +1,12 @@
+PackageIdentifier: g4f
+PackageVersion: 0.6.0.9
+Installers:
+- Architecture: x64
+  InstallerType: exe
+  InstallerUrl: https://github.com/xtekky/gpt4free/releases/download/0.6.0.9/g4f-windows-0.6.0.9.exe
+  InstallerSha256: b2259f5daf5de09e393574e2bb78bb817ba6ce4ec3f34e057afea29cba9d972c
+  InstallerSwitches:
+    Silent: /S
+    SilentWithProgress: /S
+ManifestType: installer
+ManifestVersion: 1.4.0

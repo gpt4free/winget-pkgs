@@ -1,0 +1,20 @@
+PackageIdentifier: g4f
+PackageVersion: 0.6.0.9
+PackageLocale: en-US
+Publisher: GPT4Free
+PublisherUrl: https://github.com/xtekky/gpt4free
+PackageName: g4f
+PackageUrl: https://github.com/xtekky/gpt4free
+License: GPL-3.0
+LicenseUrl: https://github.com/xtekky/gpt4free/blob/main/LICENSE
+ShortDescription: The official gpt4free repository
+Description: Various collection of powerful language models
+Tags:
+- ai
+- gpt
+- chatgpt
+- openai
+- free
+- client
+ManifestType: defaultLocale
+ManifestVersion: 1.4.0
